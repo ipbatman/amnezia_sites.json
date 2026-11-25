@@ -155,6 +155,7 @@
 6922192231792292709125.cm.a.mts.ru
 6989085501793448026364.cm.a.mts.ru
 7010303.ru
+7010839881788322414119.cm.a.mts.ru
 7145601321793447899258.cm.a.mts.ru
 7184921301794119917159.cm.a.mts.ru
 7221156291791993697141.cm.a.mts.ru
@@ -677,6 +678,8 @@ adsrv.hh.ru
 advisor.api.2gis.ru
 adx.videonow.ru
 adygheya.ru
+aemetrics.aliexpress.ru
+aer-reasons.aliexpress.ru
 aeroflot.ru
 agat-haval.ru
 ai-stat.ru
@@ -693,9 +696,11 @@ alb.reddit.com
 alfabank.ru
 alfastrah.ru
 algoritmika.org
+aliexpress.ru
 alkoteka.com
 all-sbor.net/forum
 allbeton.ru/forum
+allcables.ru
 alltime.ru
 allwebs.ru
 altai-republic.ru
@@ -712,6 +717,7 @@ amwine.ru
 an.mail.ru
 an.yandex.ru
 anafor.ru/forums
+analytics.dns-shop.ru
 anchem.ru/forum
 andcvet.narod.ru
 androidinsider.ru
@@ -720,6 +726,7 @@ antara-club.ru
 anti-malware.ru
 antonksan.ru
 aosd.ru
+apart-rus.ru
 api-maps.yandex.ru
 api.1tv.ru
 api.a.mts.ru
@@ -850,6 +857,8 @@ basket-05.wbbasket.ru
 basket-09.wbbasket.ru
 basket-10.wbbasket.ru
 basket-12.wbbasket.ru
+basket-13.wbbasket.ru
+basket-14.wbbasket.ru
 basket-15.wbbasket.ru
 basket-16.wbbasket.ru
 basket-17.wbbasket.ru
@@ -867,6 +876,7 @@ basket-28.wbbasket.ru
 basket-29.wbbasket.ru
 basket-30.wbbasket.ru
 basket-31.wbbasket.ru
+basket-32.wbbasket.ru
 basket-33.wbbasket.ru
 basket-34.wbbasket.ru
 basket-36.wbbasket.ru
@@ -905,6 +915,7 @@ bfds.sberbank.ru
 bfm.ru
 bgforum.ru
 bglife.ru
+bigtv.ru
 biketrials.ru/live
 biopole.info/forum
 biotechnica.ru
@@ -1094,6 +1105,7 @@ connect.ok.ru
 console.rustore.ru
 consultant.ru
 consultant29.ru
+consultsystems.ru
 content-watch.ru
 content.adriver.ru
 content.foto.my.mail.ru
@@ -1186,6 +1198,7 @@ direct.yandex.ru
 disk.2gis.com
 disk.yandex.ru
 distschool.ru
+dj-store.ru
 dk573.esgms.ru
 dmg.digitaltarget.ru
 dmitryponomarev.ru
@@ -2254,6 +2267,7 @@ nnov.ru
 nntv-snap.cdnvideo.ru
 node-sber1-az1-21.jivo.ru
 node-sber1-az1-24.jivo.ru
+node-sber1-az2-20.jivo.ru
 node-sber1-az3-20.jivo.ru
 node-sber1-az3-21.jivo.ru
 node6.vito.sber.ru
@@ -2339,6 +2353,7 @@ partner.yandex.ru
 partnersearch.ru/business
 passatworld.ru/forum.php
 passport.yandex.ru
+pastandnow.ru
 pay.yandex.ru
 payment-widget.plus.kinopoisk.ru
 payment-widget.plus.yandex.ru
@@ -2725,6 +2740,7 @@ shophelp.ru/forum
 showcase-bff.svc.reg.ru
 showcase-static.reg.ru
 sign-forum.ru
+signal-doroga.ru
 silver.ru
 simferopol.in
 simplemachines.ru
@@ -2807,6 +2823,7 @@ ssp.adriver.ru
 ssp.rambler.ru
 ssp.rutube.ru
 st-ok.cdn-vk.ru
+st.aliexpress.ru
 st.avto.ru
 st.gismeteo.st
 st.gogov.ru
@@ -2864,6 +2881,7 @@ static.rambler.ru
 static.rtbcdn.ru
 static.rustore.ru
 static.rutube.ru
+static.rutubelist.ru
 static.santehnika-online.ru
 static.smi2.net
 static.stoloto.ru
@@ -3236,6 +3254,7 @@ udmgossovet.ru
 udmurt.ru
 ufa1.ru
 ufacity.info
+ug-bt.wildberries.ru
 ugookn.nobl.ru
 ugrei.net/forum/forums.html
 ui-bt.wildberries.ru
@@ -3668,6 +3687,7 @@ widget.svk-native.ru
 widget.tainstva.ru
 widgets.kinopoisk.ru
 widgets.mail.ru
+widgets.mango-office.ru
 wikilect-widget.website.yandexcloud.net
 wikimedia.org
 wildberries.ru
@@ -3681,9 +3701,11 @@ workspace.cdn-vk.ru
 workspace.ru
 wrk.ru/forums
 wroom.ru
+ws-sio.vc.ru
 ws.ozon.ru
 ws.pikabu.ru
 wtatour.ru
+www-genshin.ru
 www1.ru
 x-bikers.ru/forum
 x5.ru
