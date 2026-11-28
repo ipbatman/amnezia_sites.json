@@ -635,6 +635,7 @@ a-73191461-6-575-0nm12d-000.pms.mail.ru
 a-73192207-6-150-0nm12d-000.pms.mail.ru
 a-73192385-6-575-0nm12d-000.pms.mail.ru
 a-73192490-6-575-0nm12d-000.pms.mail.ru
+a-api.livejournal.com
 a.dns-shop.ru
 a.lotus-dsp.ru
 a.suprion.ru
@@ -647,6 +648,7 @@ abrau.ru
 abraudurso-studio.ru
 abt.s3.yandex.net
 ac.avito.ru
+ac.pics.livejournal.com
 academ.club
 accord-russia.ru/index.php
 account.mail.ru
@@ -654,6 +656,7 @@ acdn.t-static.ru
 acollector.wb.ru
 ad.adriver.ru
 ad.mail.ru
+adblock.services.livejournal.com
 adfox-hb-bidder.rutarget.ru
 adfstat.yandex.ru
 adm-nao.ru
@@ -757,6 +760,7 @@ api.vp.rambler.ru
 api.wavesend.ru
 api.weather.yandex.ru
 api2.ivi.ru
+apim.moex.com
 apiok.ru
 apisdk.live.vkvideo.ru
 aplus.qwen.ai
@@ -832,6 +836,7 @@ avtonovostidnya.ru
 avtor24.ru
 away.vk.ru
 azbyka.ru/forum
+b-beta-stat.livejournal.com
 b.efind.ru
 b.thumbs.redditmedia.com
 b17.ru/forum
@@ -910,6 +915,7 @@ belregion.ru
 berforum.ru
 berizaryad.ru
 bestfilez.net/forums
+beta-ic.pics.livejournal.com
 bezformata.com
 bfds.sberbank.ru
 bfm.ru
@@ -1578,12 +1584,14 @@ frenchbulldog.borda.ru
 freshauto.ru
 frontend.vh.yandex.ru
 fryazino.net/forum
+fs.moex.com
 fsb.ru
 fsk.ru
 fssprus.ru
 fun-on-the-run.ru
 fusionguru.ru/forum
 futajik.ru/forum
+g-userpic.livejournal.com
 gac.ru
 gal.biblioclub.ru
 galloper.ru/forum
@@ -1599,6 +1607,7 @@ gazeta.press
 gazeta.ru
 gazprom.ru
 gazprombank.ru
+gc.pics.livejournal.com
 geely-motors.com
 gentra-club.ru
 geobasket.ru
@@ -1697,9 +1706,11 @@ hummerclubrus.ru/index.php?forums
 huralrk.ru
 hv-info.ru/gepatit-forum
 hyperauto.ru
+i-origin.pics.livejournal.com
 i.gogov.ru
 i.hh.ru
 i.oneme.ru
+i.pics.livejournal.com
 i.uralweb.ru
 i042.radikal.ru
 i053.radikal.ru
@@ -1725,6 +1736,7 @@ iamcook.ru
 ib.cdnstroy.ru
 ic.cdnstroy.ru
 ic.gipernn.ru
+ic.pics.livejournal.com
 icdn.lenta.ru
 ichip.ru
 icmp0.ru
@@ -1809,6 +1821,7 @@ irkutskmedia.ru
 irzs.ru
 is.cdnstroy.ru
 is.gipernn.ru
+iss.moex.com
 it.gipernn.ru
 iv.kommersant.ru
 iv.okcdn.ru
@@ -1912,7 +1925,9 @@ kurganobl.ru
 kurganoblduma.ru
 kurskduma.ru
 kursograf.ru
+l-api.livejo
 l-pro.ldxcvz.ru
+l-userpic.livejournal.com
 lada-forum.ru
 lada-granta.net
 lada-largus.com/forum
@@ -2249,6 +2264,7 @@ nic.ru
 nismo-club.ru/forum
 niva4x4.ru
 niver.ru/index.php
+njs.services.livejournal.com
 nkj.ru/forum
 nn.cian.ru
 nn.dom.ru
@@ -2265,6 +2281,7 @@ nnov.ngounb.ru
 nnov.realxenon.ru
 nnov.ru
 nntv-snap.cdnvideo.ru
+noadblock.services.livejournal.com
 node-sber1-az1-21.jivo.ru
 node-sber1-az1-24.jivo.ru
 node-sber1-az2-20.jivo.ru
@@ -2277,6 +2294,8 @@ novocherkassk.net
 novostivolgograda.ru
 novreg.ru
 nplus1.ru
+ns1.moex.com
+ns2.moex.com
 nslnr.su
 nso.ru
 nspk.ru
@@ -2316,6 +2335,7 @@ omskportal.ru
 oneme.ru
 online.metro-cc.ru
 online.sberbank.ru
+oodd.livejournal.com
 opac.liart.ru
 opac.nekrasovka.ru
 opc-club.ru/vb
@@ -2388,6 +2408,7 @@ phpforum.su
 pic.mysku-st.ru
 pic.rtbcdn.ru
 pico-de-orizaba.day.ru
+pics.livejournal.com
 pics.utro.ru
 pik.ru
 pikabu.ru
@@ -2401,6 +2422,7 @@ plati.market
 platiecom.ru
 platimultiqr.ru
 platiqr.ru
+play-apim.beta.moex.com
 playground.ru
 playtruck.2bb.ru
 pluggedin.ru
@@ -2698,6 +2720,7 @@ sbup.com/seo-forum
 scaleforum.ru
 scalemodels.ru/modules/forum
 scbist.com
+school.moex.com
 school.spbstu.ru
 science.mail.ru
 scooter-club.ru/forum
@@ -2726,6 +2749,7 @@ seres.ru
 serjik.ru/forum
 servers7.adriver.ru
 serverspace.ru
+services.livejournal.com
 sevastopol.su
 sevastopolmedia.ru
 sfd.gosuslugi.ru
@@ -2799,6 +2823,10 @@ spbkbran.ru
 spbtalk.ru
 special.interfax.ru
 special.pikabu.ru
+spfi.moex.com
+spfidemo.moex.com
+spfifix.moex.com
+spfiFixdemo.moex.com
 spigotmc.ru
 splitter.wb.ru
 sport-interfax.ru
@@ -2813,11 +2841,13 @@ spvtomske.ru/forum
 sravni.ru
 ss.qwen.ai
 sskkuban.ru
+sso-us.moex.com
 sso.artlebedev.ru
 sso.auto.ru
 sso.kinopoisk.ru
 sso.passport.yandex.ru
 sso.ya.ru
+sso2.beta.moex.com
 ssp-rtb.sape.ru
 ssp.adriver.ru
 ssp.rambler.ru
@@ -2841,6 +2871,7 @@ st1-24.vk.ru
 st1-27.vk.ru
 st1-55.vk.ru
 st1-84.vk.ru
+stage1.livejournal.com
 stalker-portal.ru/forums
 staraya-moneta.ru/forum
 starexclub.ru/forum
@@ -2908,6 +2939,7 @@ stoloto.ru
 stom.ru
 stop-narko.info
 storage.mds.yandex.net
+stories.livejournal.com
 strana.com
 stratege.ru/forums
 stream.1tv.ru
@@ -3223,6 +3255,7 @@ toyotacamry.ru/forum.php
 toyster.ru/forum
 tr-page.yandex.ru
 tracker.smartcallback.ru
+trade.moex.com
 trafffgen.rambler.ru
 trailblazerclub.ru/forum
 traiv-komplekt.ru
@@ -3264,6 +3297,7 @@ umschool.net
 unikdoc.rusarchives.ru
 unistroy.org
 unsorted.me/forum.php
+up.pics.livejournal.com
 upload.lori.ru
 upload.rustore.ru
 uploader.cloud.mail.ru
@@ -3300,7 +3334,10 @@ vast.nashindex.ru
 vaz-2106.ru/forum
 vaz.ee/forum
 vbilliard.ru
+vc.dev.videos.livejournal.com
 vc.ru
+vc.stage.videos.livejournal.com
+vc.videos.livejournal.com
 vd202.okcdn.ru
 vd205.okcdn.ru
 vd206.okcdn.ru
@@ -3670,6 +3707,7 @@ web-api.dom.ru
 web-api.rustore.ru
 web-static.mindbox.ru
 web.api.vk.ru
+web.moex.com
 web2web.tbank.ru
 webmaster.yandex.ru
 websbol.ant.sberbank.ru
@@ -3713,6 +3751,7 @@ x5m.x5.ru
 x81p4z.ru
 xakep.ru
 xapi.ozon.ru
+xc3.services.livejournal.com
 xc60-club.ru/xcforum
 xcraft.ru/forum
 xn--7-7sbirhro.xn--80ahmohdapg.xn--80asehdb
