@@ -1984,6 +1984,7 @@ ir-13.ozone.ru
 ir-14.ozone.ru
 ir-26.ozone.ru
 ir-3.ozone.ru
+ir-5.ozone.ru
 ir.cdnstroy.ru
 ir.ozone.ru
 irecommend.ru
