@@ -1353,6 +1353,7 @@ belregion.ru
 berforum.ru
 berizaryad.ru
 bestfilez.net/forums
+beta-api.newradio.ru
 beta-ic.pics.livejournal.com
 bezformata.com
 bfds.sberbank.ru
@@ -1443,6 +1444,7 @@ cdn.club.dns-shop.ru
 cdn.deepseek.com
 cdn.direct.i-dgtl.ru
 cdn.enkod.ru
+cdn.finam.ru
 cdn.gpb.ru
 cdn.hsmedia.ru
 cdn.infourok.ru
@@ -1471,6 +1473,7 @@ cdn5.vedomosti.ru
 cdnfiles.rg.ru
 cdnn21.img.ria.ru
 cdnn21.imgria.ru
+cdnrf.finam.ru
 cdnrtbsape.ru
 cdnstatic.rg.ru
 cdnvideo.ru
@@ -2051,11 +2054,15 @@ fs.moex.com
 fsb.ru
 fsk.ru
 fssprus.ru
+ftrr04.finam.ru
 fulr.karelia.ru
 fun-on-the-run.ru
 fusionguru.ru/forum
 futajik.ru/forum
 g-userpic.livejournal.com
+ga-cdn.finam.ru
+ga-cdn2.finam.ru
+ga.finam.ru
 gac.ru
 gal.biblioclub.ru
 galloper.ru/forum
@@ -2536,6 +2543,7 @@ master-x.com
 mastergrad.com
 materinstvo.ru
 matomo.datago.ru
+matomo.finam.ru
 matrix.redditspace.com
 matushki.ru
 mauforum.ru
@@ -3396,9 +3404,11 @@ st1-21.vk.ru
 st1-23.vk.ru
 st1-24.vk.ru
 st1-27.vk.ru
+st1-28.vk.ru
 st1-55.vk.ru
 st1-84.vk.ru
 st1-86.vk.ru
+st1-95.vk.ru
 st1-96.vk.ru
 stage1.livejournal.com
 stalker-portal.ru/forums
@@ -4304,6 +4314,7 @@ widget.sparrow.ru
 widget.svk-native.ru
 widget.tainstva.ru
 widget.uxfeedback.ru
+widgets-cdn.finam.ru
 widgets.kinopoisk.ru
 widgets.mail.ru
 widgets.mango-office.ru
