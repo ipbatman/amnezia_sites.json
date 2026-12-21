@@ -1,7 +1,9 @@
 0f3f3ba7-fdc4-4c79-ab4f-841b335765e1.dsp.mts.ru
 1.downloader.disk.yandex.ru
+1010--6aa6517b-9125-44f6-8335-e6e48f142221.stbid.ru
 1010--9a60320c-921b-4e8e-9218-3237996fcafe.stbid.ru
 1020486261795237253440.cm.a.mts.ru
+1025--ifxdcvkqmuzxmncek5lwoslcob4u2vsnivdgo---1.stbid.ru
 1074377721796281634470.cm.a.mts.ru
 107klub.com
 110km.ru
@@ -44,6 +46,7 @@
 1799432021793448037074.cm.a.mts.ru
 1971333121796281475868.cm.a.mts.ru
 1987097921792293517236.cm.a.mts.ru
+1cd5c3c7d5a445d59c7f73b38cf6da12.ops.beeline.ru
 1tv.ru
 2007057481792228974030.cm.a.mts.ru
 2069673511792293290734.cm.a.mts.ru
@@ -262,6 +265,7 @@
 9954990791793764358837.cm.a.mts.ru
 9962008371791993473074.cm.a.mts.ru
 a-106555-10-599-0nm12d-000.pms.mail.ru
+a-110799-1-594-0nm12d-000.pms.mail.ru
 a-112744-1-594-0nm12d-000.pms.mail.ru
 a-131421-1-62-0nm12d-000.pms.mail.ru
 a-133598-1-594-0nm12d-000.pms.mail.ru
@@ -298,6 +302,14 @@ a-136877-1-77-0nm12d-000.pms.mail.ru
 a-137273-1-594-0nm12d-000.pms.mail.ru
 a-137285-1-594-0nm12d-000.pms.mail.ru
 a-137286-1-594-0nm12d-000.pms.mail.ru
+a-137505-1-594-0nm12d-000.pms.mail.ru
+a-137614-1-594-0nm12d-000.pms.mail.ru
+a-137630-1-594-0nm12d-000.pms.mail.ru
+a-137634-1-594-0nm12d-000.pms.mail.ru
+a-137637-1-594-0nm12d-000.pms.mail.ru
+a-137639-1-594-0nm12d-000.pms.mail.ru
+a-137647-1-594-0nm12d-000.pms.mail.ru
+a-137650-1-594-0nm12d-000.pms.mail.ru
 a-139384-42-598-0nm12d-000.pms.mail.ru
 a-143397-2-592-0nm12d-000.pms.mail.ru
 a-143399-42-62-0nm12d-000.pms.mail.ru
@@ -381,6 +393,8 @@ a-147893-42-598-0nm12d-000.pms.mail.ru
 a-148063-42-598-0nm12d-000.pms.mail.ru
 a-148065-42-292-0nm12d-000.pms.mail.ru
 a-148088-42-292-0nm12d-000.pms.mail.ru
+a-148283-2-592-0nm12d-000.pms.mail.ru
+a-148456-2-592-0nm12d-000.pms.mail.ru
 a-160375-10-599-0nm12d-000.pms.mail.ru
 a-160468-10-599-0nm12d-000.pms.mail.ru
 a-160472-10-599-0nm12d-000.pms.mail.ru
@@ -419,6 +433,7 @@ a-212231-9-2039-0nm12d-000.pms.mail.ru
 a-212374-9-260-0nm12d-000.pms.mail.ru
 a-212430-9-62-0nm12d-000.pms.mail.ru
 a-212435-9-83-0nm12d-000.pms.mail.ru
+a-212580-9-83-0nm12d-000.pms.mail.ru
 a-3822634-4-593-0nm12d-000.pms.mail.ru
 a-3956121-4-2039-0nm12d-000.pms.mail.ru
 a-3956133-4-62-0nm12d-000.pms.mail.ru
@@ -457,6 +472,7 @@ a-3957932-4-5-0nm12d-000.pms.mail.ru
 a-3957976-4-62-0nm12d-000.pms.mail.ru
 a-3957984-4-150-0nm12d-000.pms.mail.ru
 a-3958080-4-2039-0nm12d-000.pms.mail.ru
+a-3958287-4-424-0nm12d-000.pms.mail.ru
 a-44953-5-595-0nm12d-000.pms.mail.ru
 a-51043-10-599-0nm12d-000.pms.mail.ru
 a-57499-56-600-0nm12d-000.pms.mail.ru
@@ -511,6 +527,7 @@ a-606342-5-595-0nm12d-000.pms.mail.ru
 a-606552-5-595-0nm12d-000.pms.mail.ru
 a-606587-5-595-0nm12d-000.pms.mail.ru
 a-606767-5-595-0nm12d-000.pms.mail.ru
+a-607169-5-595-0nm12d-000.pms.mail.ru
 a-60827-56-600-0nm12d-000.pms.mail.ru
 a-60838-56-600-0nm12d-000.pms.mail.ru
 a-60852-56-600-0nm12d-000.pms.mail.ru
@@ -532,6 +549,11 @@ a-62220-56-600-0nm12d-000.pms.mail.ru
 a-62320-56-600-0nm12d-000.pms.mail.ru
 a-62329-56-600-0nm12d-000.pms.mail.ru
 a-62360-56-600-0nm12d-000.pms.mail.ru
+a-62405-56-62-0nm12d-000.pms.mail.ru
+a-62576-56-600-0nm12d-000.pms.mail.ru
+a-62613-56-600-0nm12d-000.pms.mail.ru
+a-62626-56-600-0nm12d-000.pms.mail.ru
+a-62694-56-600-0nm12d-000.pms.mail.ru
 a-68529994-53-586-0nm12d-000.pms.mail.ru
 a-69235555-51-585-0nm12d-000.pms.mail.ru
 a-69235647-51-1-0nm12d-000.pms.mail.ru
@@ -612,6 +634,12 @@ a-69242658-51-585-0nm12d-000.pms.mail.ru
 a-69242791-51-585-0nm12d-000.pms.mail.ru
 a-69242889-51-585-0nm12d-000.pms.mail.ru
 a-69242937-51-585-0nm12d-000.pms.mail.ru
+a-69243384-51-1-0nm12d-000.pms.mail.ru
+a-69243389-51-585-0nm12d-000.pms.mail.ru
+a-69243392-51-585-0nm12d-000.pms.mail.ru
+a-69243428-51-585-0nm12d-000.pms.mail.ru
+a-69243440-51-585-0nm12d-000.pms.mail.ru
+a-69243445-51-585-0nm12d-000.pms.mail.ru
 a-69644808-53-586-0nm12d-000.pms.mail.ru
 a-69644841-53-586-0nm12d-000.pms.mail.ru
 a-69644852-53-586-0nm12d-000.pms.mail.ru
@@ -676,6 +704,15 @@ a-69655865-53-586-0nm12d-000.pms.mail.ru
 a-69655943-53-586-0nm12d-000.pms.mail.ru
 a-69655944-53-586-0nm12d-000.pms.mail.ru
 a-69656142-53-586-0nm12d-000.pms.mail.ru
+a-69656463-53-586-0nm12d-000.pms.mail.ru
+a-69656554-53-586-0nm12d-000.pms.mail.ru
+a-69656574-53-586-0nm12d-000.pms.mail.ru
+a-69656639-53-586-0nm12d-000.pms.mail.ru
+a-69656655-53-422-0nm12d-000.pms.mail.ru
+a-69656692-53-586-0nm12d-000.pms.mail.ru
+a-69656699-53-586-0nm12d-000.pms.mail.ru
+a-69656747-53-586-0nm12d-000.pms.mail.ru
+a-69656750-53-586-0nm12d-000.pms.mail.ru
 a-72509319-8-587-0nm12d-000.pms.mail.ru
 a-72519373-6-575-0nm12d-000.pms.mail.ru
 a-72519374-8-587-0nm12d-000.pms.mail.ru
@@ -728,6 +765,7 @@ a-72996949-8-57-0nm12d-000.pms.mail.ru
 a-72996975-8-1794-0nm12d-000.pms.mail.ru
 a-72997229-8-587-0nm12d-000.pms.mail.ru
 a-72997456-8-197-0nm12d-000.pms.mail.ru
+a-72998542-8-57-0nm12d-000.pms.mail.ru
 a-73057732-7-588-0nm12d-000.pms.mail.ru
 a-73058041-7-588-0nm12d-000.pms.mail.ru
 a-73062721-6-1-0nm12d-000.pms.mail.ru
@@ -1054,12 +1092,40 @@ a-73503964-6-575-0nm12d-000.pms.mail.ru
 a-73503985-6-575-0nm12d-000.pms.mail.ru
 a-73505166-6-138-0nm12d-000.pms.mail.ru
 a-73505337-6-77-0nm12d-000.pms.mail.ru
+a-73528014-7-588-0nm12d-000.pms.mail.ru
+a-73534446-6-575-0nm12d-000.pms.mail.ru
+a-73534573-6-1-0nm12d-000.pms.mail.ru
+a-73534718-6-575-0nm12d-000.pms.mail.ru
+a-73535620-6-77-0nm12d-000.pms.mail.ru
+a-73536025-6-138-0nm12d-000.pms.mail.ru
+a-73536832-6-575-0nm12d-000.pms.mail.ru
+a-73537006-6-575-0nm12d-000.pms.mail.ru
+a-73537711-6-175-0nm12d-000.pms.mail.ru
+a-73539031-6-575-0nm12d-000.pms.mail.ru
+a-73539142-6-1-0nm12d-000.pms.mail.ru
+a-73539664-6-575-0nm12d-000.pms.mail.ru
+a-73540150-6-1-0nm12d-000.pms.mail.ru
+a-73540212-6-77-0nm12d-000.pms.mail.ru
+a-73540345-6-77-0nm12d-000.pms.mail.ru
+a-73540696-6-1-0nm12d-000.pms.mail.ru
+a-73541667-6-77-0nm12d-000.pms.mail.ru
+a-73542036-6-1-0nm12d-000.pms.mail.ru
+a-73542121-6-1-0nm12d-000.pms.mail.ru
+a-73542209-6-475-0nm12d-000.pms.mail.ru
+a-73543298-6-575-0nm12d-000.pms.mail.ru
+a-73543445-6-575-0nm12d-000.pms.mail.ru
+a-73543570-6-575-0nm12d-000.pms.mail.ru
+a-73543692-6-575-0nm12d-000.pms.mail.ru
+a-73543818-6-575-0nm12d-000.pms.mail.ru
+a-73544425-6-575-0nm12d-000.pms.mail.ru
+a-73544750-6-575-0nm12d-000.pms.mail.ru
 a-api.livejournal.com
 a.dns-shop.ru
 a.lotus-dsp.ru
 a.ria.ru
 a.suprion.ru
 a.wb.ru
+a1.drive-data.ru
 a101.ru
 a7.ru
 ab-ct.ru
@@ -1088,11 +1154,13 @@ admin-smolensk.ru
 admoblkaluga.ru
 admrzn.ru
 admtyumen.ru
+adriver-sync.rutarget.ru
 ads-heads.ru
 ads-media.wildberries.ru
 ads-storage.avito.ru
 ads.adfox.ru
 ads.adtec.ru
+ads.giftclick.ru
 ads.gpm-ssp.ru
 ads.vk.com
 ads.vk.ru
@@ -1142,6 +1210,7 @@ amurobl.ru
 amwine.ru
 an.mail.ru
 an.yandex.ru
+an1upe3v4dwwgibpymvmefg-adr.ops.beeline.ru
 anafor.ru/forums
 analytics.dns-shop.ru
 anchem.ru/forum
@@ -1154,12 +1223,14 @@ antonksan.ru
 aosd.ru
 apart-rus.ru
 apf.attachmail.ru
+api-common.tbank.ru
 api-maps.yandex.ru
 api.1tv.ru
 api.a.mts.ru
 api.acquisition-gwe.plus.kinopoisk.ru
 api.acquisition-gwe.plus.yandex.ru
 api.avtor24.ru
+api.bcs.ru
 api.bibliosearch.ru
 api.consultnn.ru
 api.domclick.ru
@@ -1177,6 +1248,7 @@ api.rustore.ru
 api.smartik.ru
 api.stoloto.ru
 api.tainstva.ru
+api.tbank.ru
 api.vc.ru
 api.vk.com
 api.vk.ru
@@ -1190,6 +1262,7 @@ apiok.ru
 apisdk.live.vkvideo.ru
 aplus.qwen.ai
 app.mail.ru
+app.svyazio.ru
 appleinsider.ru
 appsmail.ru
 apptracer.ru
@@ -1247,6 +1320,7 @@ autoreview.ru
 autoru.static-storage.net
 autosalons.ru
 autotravel-nn.ru
+avatars.avto.ru
 avatars.dzeninfra.ru
 avatars.mds.yandex.net
 avensis-club.ru/forum
@@ -1345,6 +1419,8 @@ basket-57.wbbasket.ru
 bassclub.ru/forum
 bbs.nashalife.ru
 bbs.radiolink.ru/forum
+bcs-express.ru
+be.broker.ru
 beatles.ru/postman/forum.asp
 beeline.ru
 beledi.ru/forum
@@ -1384,6 +1460,7 @@ bombler.ru
 bonforum.com
 bonuscake.ru
 Bookasutp.ru
+books.google.ru
 boosty.to
 bormotuhi.net
 bot.gosuslugi.ru
@@ -1401,7 +1478,9 @@ bu--s199.sync.t2.ru
 bu--s200.sync.t2.ru
 budo.community
 buro247.ru
+business.tbank.ru
 bvf.ru/forum
+c.crosstat.ru
 c.dns-shop.ru
 calltouch.ru
 cap.ru
@@ -1422,11 +1501,13 @@ catgallery.ru/forums
 caves.ru
 cbr.ru
 cbs-kstovo.ru
+cbs-semenov.ru
 cccp3d.ru
 cdek.ru
 cdn-asset.ura.news
 cdn-assets.trx.tradedealer.ru
 cdn-b2c.dom.ru
+cdn-ec-img.vp.t-pulse.ru
 cdn-media.tass.ru
 cdn-rtb.sape.ru
 cdn-ru.bitrix24.ru
@@ -1438,6 +1519,7 @@ cdn.adtec.ru
 cdn.api.domlenta.ru
 cdn.api.lenta.com
 cdn.apiweb.rolf.ru
+cdn.bcs.ru
 cdn.bfm.ru
 cdn.botfaqtor.ru
 cdn.club.dns-shop.ru
@@ -1456,6 +1538,7 @@ cdn.litres.ru
 cdn.perxis.ru
 cdn.ren.tv
 cdn.sportmaster.ru
+cdn.t-static.ru
 cdn.tbank.ru
 cdn.trx.tradedealer.ru
 cdn.uxfeedback.ru
@@ -1566,6 +1649,7 @@ console.rustore.ru
 consultant.ru
 consultant29.ru
 consultsystems.ru
+content-static-cdn.invest-media.tbank.ru
 content-watch.ru
 content.adriver.ru
 content.foto.my.mail.ru
@@ -1581,6 +1665,7 @@ core-renderer-tiles.maps.yandex.ru
 corpblog.ostrovok.ru
 corsapi.imgsmail.ru
 council.gov.ru
+counter.drom.ru
 counter.nn.ru
 counter.yadro.ru
 cp-club.ru
@@ -1636,6 +1721,7 @@ d.radikal.ru
 d8.c6.b0.a1.top.list.ru
 da.cb.b1.a2.top.mail.ru
 daewooclub.ru/daewoo-forum
+dante.flavii.ru
 darkside.ru/forum
 data-checker.wildberries.ru
 data.nalog.ru
@@ -1655,6 +1741,7 @@ dia-club.ru/forum_ru
 diablozone.net/forum
 dict.fu-lab.ru
 diesel.elcat.kg
+digi-keys.ru
 digital.rk08.ru
 digitalocean.ru
 diorama.ru/forum
@@ -1689,6 +1776,7 @@ dota2.ru/forum
 download.2gis.com
 dp.ru
 drevlit.ru
+drive2.ru
 drom.ru
 dront.ru
 ds-frontend.weborama-tech.ru
@@ -1758,6 +1846,7 @@ epp.genproc.gov.ru
 er.ru
 ermolino-produkty.ru
 err.lenta.ru
+error-hub.tbank.ru
 error-hub.tinkoff.ru
 es.tbank.ru
 esa-res.online.sberbank.ru
@@ -1775,8 +1864,10 @@ event-relay.yoomoney.ru
 event.tradedealer.ru
 eventtrace.ru
 evolute.ru
+exchange.cobra-code.ru
 Exist.ru
 expert.ru
+expert.yandex.ru
 ext-cloudcdn-rurov09mskix-01.cdn.yandex.net
 ext.clickstream.sberbank.ru
 ext.clickstream.sbrf.ru
@@ -1785,6 +1876,7 @@ external-preview.redd.it
 f4.motogon.ru
 factornews.ru
 fai.org.ru/forum
+fallback.cdn-tinkoff.ru
 fanagoria.ru
 fanfishka.ru/forum
 fantlab.ru/forum
@@ -1816,6 +1908,7 @@ finance.rambler.ru
 findozor.net/forum
 finforums.ru
 fingerprint.t-static.ru
+finlibrary.ru
 finmarket.ru
 fips.ru
 fish.karelia.ru/phpBB3
@@ -2180,6 +2273,7 @@ huralrk.ru
 hutun.ru
 hv-info.ru/gepatit-forum
 hyperauto.ru
+i-a.drive-data.ru
 i-origin.pics.livejournal.com
 i.gogov.ru
 i.hh.ru
@@ -2238,6 +2332,7 @@ il.cdnstroy.ru
 il.gipernn.ru
 il2.kubannet.ru/forum
 ili-nnov.ru
+ilyabirman.ru
 im-konsalting.ru
 im.gipernn.ru
 image.sendsay.ru
@@ -2264,6 +2359,7 @@ imgproxy-v2.tradedealer.ru
 imgs2.imgsmail.ru
 imho.ws
 imtw.ru
+in-similar.wildberries.ru
 in.gipernn.ru
 info-forum.ru
 info.2gis.ru
@@ -2281,6 +2377,8 @@ installments-aggregator-bt.wildberries.ru
 installments.wildberries.ru
 interfax.ru
 internet-technologies.ru
+invest-brands.cdn-tinkoff.ru
+invest-frontend.cdn-tinkoff.ru
 io.gipernn.ru
 ip-check.ru
 ip.cdnstroy.ru
@@ -2461,6 +2559,7 @@ leonardo.osnova.io
 letu.ru
 level.ru
 lf3.mail.ru
+libfl.ru
 library.fa.ru
 lider-group.ru
 lifecz.ru
@@ -2551,6 +2650,7 @@ max.ru
 mazda-auto.ru/index.php
 mbclub.ru
 mbukckschkalovsk.ru
+mc.avto.ru
 mc.kinopoisk.ru
 mc.yandex.ru
 mcdn.imgsmail.ru
@@ -2583,6 +2683,7 @@ microstock.ru
 mid.ru
 midural.ru
 mikrob.ru
+mikromontazh.ru
 mil.ru
 millstream-wines.ru
 miloserdie.ru
@@ -2729,15 +2830,18 @@ msu.ru
 mts.ru
 multiqr.ru
 multiqrpay.ru
+munea.ru
 museum.cbr.ru
 museum.ru
 music-divkit.music.yandex.net
 music.yandex.ru
 mvideo.ru
+my-dict.ru
 my.games
 my.justhost.ru
 my300c.ru/forum
 mybirds.ru/forums
+mybroker.storage.bcs.ru
 mycdn.me
 mymoneyart.ru
 myreptile.ru/forum
@@ -2769,6 +2873,7 @@ news.gnezdo.ru
 news.rambler.ru
 news.store.rambler.ru
 newsnn.ru
+newsroom24.ru
 newxboxone.ru
 nfs-nl.ru
 ngenix.net
@@ -2893,6 +2998,7 @@ parrots.ru
 partner.yandex.ru
 partnersearch.ru/business
 passatworld.ru/forum.php
+passport.ya.ru
 passport.yandex.ru
 pastandnow.ru
 pay.mts.ru
@@ -2939,6 +3045,8 @@ pioneerhunt.ru
 pixel-frontend.avito.ru
 pixel.adlooxtracking.ru
 pixel.dsp.onetarget.ru
+pixel.getads.ru
+pixels.getads.ru
 pl-res.online.sberbank.ru
 planetaexcel.ru/forum
 plati.market
@@ -3040,6 +3148,7 @@ puzyaka.ru/forum
 pwonline.ru/forums
 px31676a54070c479dc.telecid.ru
 px538.telecid.ru
+px5382e537fe8c75593.telecid.ru
 python.su/forum
 qth.spb.ru/forum
 questions.wildberries.ru
@@ -3047,9 +3156,11 @@ questzone.ru/forums
 queuev4.vk.com
 queuev4.vk.ru
 r-19.ru
+r.drom.ru
 r.mradx.net
 r.mtdata.ru
 r0.mradx.net
+r2.drom.ru
 r3-test.vk.ru
 r3-test.vkvideo.ru
 r3.mail.ru
@@ -3162,6 +3273,7 @@ rutor.info
 rutor.is
 rutracker.org
 rutube.ru
+rutxt.ru
 rv-assets.softonic.ru
 rv.mail.ru
 rwb.ru
@@ -3169,6 +3281,7 @@ ryazan.gov.ru
 rzd.ru
 rznoblduma.ru
 s-maxclub.ru/forum
+s.auto.drom.ru
 s.bfm.ru
 s.gazprombank.ru
 s.livelib.ru
@@ -3215,6 +3328,7 @@ s3.chipdip.ru
 s3.dfs.ivi.ru
 s3.dzeninfra.ru
 s3.wi-fi.ru
+s31.auto.drom.ru
 s48.radikal.ru
 s56.radikal.ru
 s61.radikal.ru
@@ -3375,6 +3489,7 @@ spvtomske.ru/forum
 sravni.ru
 ss.qwen.ai
 sskkuban.ru
+sso-forms-prod.t-static.ru
 sso-us.moex.com
 sso.artlebedev.ru
 sso.auto.ru
@@ -3722,14 +3837,17 @@ surveys.yandex.ru
 sushi-karate.ru
 suzdalrest.ru
 suzuki-club.ru
+sw.flavii.ru
 sw.reg.ru
 swadba.by/forum
 sykt.12voltrk.ru
+sync.opendsp.ru
 sync.rambler.ru
 sysadmins.ru
 t-j.ru
 t-s.kz
 t.dsp.abdm.ru
+t.dsp.nitrortb.ru
 tab.reformal.ru
 tabsbook.ru
 tadviser.ru
@@ -3783,6 +3901,7 @@ tischenko-photo.ru
 tj-static2-origin.t-static.ru
 tj4rxr.ru
 tkzhdanovskiy.ru
+tms.gpmdata.ru
 tns-counter.ru
 tochek.net
 tochka.com
@@ -3855,6 +3974,7 @@ uralweb.ru
 urent.ru
 urgens-nn.su
 ursa-tm.ru/forum
+usbdev.ru
 user-data-syncer.wb.ru
 user-dna-backend.tradedealer.ru
 user-events-notifier.dns-shop.ru
@@ -3898,6 +4018,7 @@ vd258.okcdn.ru
 vd263.okcdn.ru
 vd274.okcdn.ru
 vd287.okcdn.ru
+vd303.okcdn.ru
 vd305.okcdn.ru
 vd307.okcdn.ru
 vd312.okcdn.ru
@@ -3910,6 +4031,7 @@ vd359.okcdn.ru
 vd366.okcdn.ru
 vd376.okcdn.ru
 vd377.okcdn.ru
+vd381.okcdn.ru
 vd402.okcdn.ru
 vd407.okcdn.ru
 vd408.okcdn.ru
@@ -3967,6 +4089,7 @@ vd669.okcdn.ru
 vd673.okcdn.ru
 vd678.okcdn.ru
 vd685.okcdn.ru
+vd698.okcdn.ru
 vd710.okcdn.ru
 vd711.okcdn.ru
 vd714.okcdn.ru
@@ -3990,8 +4113,10 @@ vestinn.ru
 vestnik-sadovoda.ru/forum
 vfokuse.mail.ru
 vgd.ru
+vgtimes.ru
 vgtrk.ru
 videolink.okcdn.ru
+videonme-basket-06.wbbasket.ru
 viewfinder.ru/forum
 vino.ru
 visor.sberbank.ru
@@ -4028,6 +4153,7 @@ vkvd205.okcdn.ru
 vkvd207.okcdn.ru
 vkvd216.okcdn.ru
 vkvd218.okcdn.ru
+vkvd223.okcdn.ru
 vkvd236.okcdn.ru
 vkvd240.okcdn.ru
 vkvd241.okcdn.ru
@@ -4040,6 +4166,7 @@ vkvd265.okcdn.ru
 vkvd288.okcdn.ru
 vkvd293.okcdn.ru
 vkvd294.okcdn.ru
+vkvd298.okcdn.ru
 vkvd302.okcdn.ru
 vkvd303.okcdn.ru
 vkvd307.okcdn.ru
@@ -4068,6 +4195,7 @@ vkvd364.okcdn.ru
 vkvd365.okcdn.ru
 vkvd367.okcdn.ru
 vkvd369.okcdn.ru
+vkvd370.okcdn.ru
 vkvd371.okcdn.ru
 vkvd373.okcdn.ru
 vkvd374.okcdn.ru
@@ -4276,6 +4404,7 @@ vw-bus.ru
 vw-golfclub.ru/forum
 vwts.ru/forum
 vyshyvanka.ucoz.ru/forum
+vz-nn.ru
 vzpp-s.ru
 w3-reporting.reddit.com
 warbirds.tomsk.ru/phpBB3
@@ -4295,6 +4424,7 @@ wcm.weborama-tech.ru
 weather.rambler.ru
 web-api.dom.ru
 web-api.rustore.ru
+web-metrica.yandex.ru
 web-static.mindbox.ru
 web.api.vk.ru
 web.moex.com
