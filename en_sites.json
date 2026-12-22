@@ -468,6 +468,14 @@
         ]
     },
     {
+        "hostname": "repo.maven.apache.org",
+        "ip": "104.18.18.12",
+        "ips": [
+            "104.18.18.12",
+            "104.18.19.12"
+        ]
+    },
+    {
         "hostname": "rust-lang.org",
         "ip": "185.199.108.153",
         "ips": [
