@@ -1341,6 +1341,7 @@ api.rustore.ru
 api.s.mindbox.ru
 api.smartik.ru
 api.stoloto.ru
+api.t-j.ru
 api.tainstva.ru
 api.tbank.ru
 api.vc.ru
@@ -3065,6 +3066,7 @@ opc-club.ru/vb
 openedu.ru
 opennet.ru
 opentextnn.ru
+opis-cdn.tinkoffjournal.ru
 oppozit.ru/forum
 optimaclub.ru
 orel-region.ru
@@ -3169,6 +3171,8 @@ poisk-nn.ru
 poisk.yapl.ru
 pokupki21.ru
 polis-group.ru
+polls-media.t-static.ru
+polls.tbank.ru
 polosedan.ru/forum
 popcornnews.ru
 portal.mail.ru
@@ -3212,6 +3216,7 @@ privacy-cs.mail.ru
 prizyvnik.info
 prlib.ru
 prlog.ru
+probe.mddc.t-j.ru
 probirka.org/forum/index.php
 prochepetsk.ru
 prodmp.ru
@@ -3684,6 +3689,7 @@ static.xakep.ru
 static.yoomoney.ru
 static1-repo.aif.ru
 static2.ntv.ru
+static2.tinkoffjournal.ru
 statics.dmclk.ru
 stats.avito.ru
 stats.consultnn.ru
@@ -3702,6 +3708,7 @@ stoloto.ru
 stom.ru
 stop-narko.info
 storage.mds.yandex.net
+store.rambler.ru
 stories.livejournal.com
 strana.com
 stratege.ru/forums
